@@ -1,0 +1,54 @@
+/* ============================================================
+   Tailwind v4 + variables CSS ER Maçonnerie
+   ============================================================ */
+
+@import "tailwindcss";
+
+@theme {
+  /* ── Couleurs ─────────────────────────────────────────── */
+  --color-forest: #1E3A2F;
+  --color-forest-dark: #142A21;
+  --color-gold: #D4A24C;
+  --color-gold-dark: #BC8A38;
+  --color-cream: #F5F0E8;
+  --color-cream-dark: #EDE7D9;
+  --color-dark: #111810;
+  --color-text: #2A2A1E;
+  --color-text-light: #5C5B52;
+
+  /* ── Fonts ────────────────────────────────────────────── */
+  --font-display: var(--font-outfit);
+  --font-body: var(--font-source-sans);
+}
+
+/* ── Reset minimal ─────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-text);
+  font-family: var(--font-body), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}

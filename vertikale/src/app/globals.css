@@ -1,0 +1,56 @@
+/* ============================================================
+   Tailwind v4 + variables CSS VertiKALE
+   Palette : vert forêt profond + vert-gris + fond clair naturel
+   ============================================================ */
+
+@import "tailwindcss";
+
+@theme {
+  /* ── Couleurs ─────────────────────────────────────────── */
+  --color-foret: #2A4A2E;
+  --color-foret-dark: #1C3320;
+  --color-pierre: #6B7B5E;
+  --color-sable: #F2F4EF;
+  --color-sable-dark: #E6EAE0;
+  --color-accent: #5C9E31;
+  --color-accent-dark: #4A8225;
+  --color-dark: #162018;
+  --color-text: #222B1E;
+  --color-text-light: #566151;
+
+  /* ── Fonts ────────────────────────────────────────────── */
+  --font-display: var(--font-playfair);
+  --font-body: var(--font-lato);
+}
+
+/* ── Reset minimal ─────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-sable);
+  color: var(--color-text);
+  font-family: var(--font-body), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
