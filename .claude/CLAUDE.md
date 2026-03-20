@@ -273,6 +273,23 @@ L'URL temporaire est envoyée au prospect dans le message LinkedIn.
 
 ---
 
+## Règles Git — obligatoires à chaque nouveau prototype
+
+Lors de la création d'un nouveau prototype (nouveau dossier dans `freelance_protos/`) :
+
+1. **Toujours créer un `.gitignore` Next.js complet** dans le dossier du prototype, avant le premier commit.
+   Il doit contenir au minimum : `node_modules`, `.next/`, `.env*`, `.vercel`, `*.tsbuildinfo`.
+
+2. **Ne jamais commiter `node_modules` ou `.next/`** — ces dossiers sont régénérés par `npm install` et `npm run build`.
+
+3. Si des fichiers lourds ont été commités par erreur, les retirer avec :
+   ```bash
+   git rm --cached -r node_modules .next
+   git commit -m "chore: retirer node_modules et .next du tracking git"
+   ```
+
+---
+
 ## Ce qu'il NE FAUT PAS faire
 
 - Utiliser un dark mode par défaut (les artisans et PME préfèrent les fonds clairs en général)
